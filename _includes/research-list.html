@@ -1,0 +1,8 @@
+{% for work in site.data.research %}
+<div class="research-entry">
+  <p class="research-meta">{{ work.area }} <span class="work-status">{{ work.status }}</span></p>
+  <h3>{{ work.title }}</h3>
+  <p>{{ work.summary }}</p>
+  {% if work.code %}<p><a href="{{ work.code }}">Code <span aria-hidden="true">&rarr;</span></a></p>{% endif %}
+</div>
+{% endfor %}

@@ -1,64 +1,27 @@
 ---
-layout: archive
-title: "CV"
+title: Curriculum Vitae
 permalink: /cv/
-author_profile: true
 redirect_from:
-  - /resume
+  - /resume/
 ---
 
-{% include base_path %}
+[Download CV (PDF)]({{ '/assets/documents/dexuan-zhao-cv.pdf' | relative_url }}){: .btn .btn--primary}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+**Dexuan Zhao** · [xaviersivan@stu.zzu.edu.cn](mailto:xaviersivan@stu.zzu.edu.cn) · [GitHub](https://github.com/gojosatolu)
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Education
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+{% capture education %}{% include education-content.md %}{% endcapture %}
+{{ education | markdownify }}
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Research Interests
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+Causal learning; spatial vision; model compression; low-level vision.
+
+## Research & Projects
+
+{% include research-list.html %}
+
+## Selected Honors & Awards
+
+{% include honors-list.html %}
