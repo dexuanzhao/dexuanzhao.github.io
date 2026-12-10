@@ -15,6 +15,14 @@ The site uses Academic Pages / Minimal Mistakes. The original MIT license is ret
 - `images/dexuan-zhao.jpg`: original portrait supplied by the owner
 - `assets/documents/dexuan-zhao-cv.pdf`: downloadable English CV
 
+## Publish a blog post
+
+1. Copy the [reading note](_drafts/reading-note.md) or [experiment log](_drafts/experiment-log.md) template.
+2. Edit the title, the one-sentence `excerpt`, and the body in Chinese or English. Choose a short slug for the address.
+3. Save the finished file as `_posts/YYYY-MM-DD-slug.md`, using its publication date, and commit it to `master`. GitHub Pages will add the post to [Blog](https://dexuanzhao.github.io/blog/) in reverse chronological order.
+
+For example, `_posts/2026-12-10-exposure-fusion.md` would open at `/blog/2026/12/10/exposure-fusion/`.
+
 ## Preview locally
 
 Install Ruby 3.3+, then run `bundle install` and `bundle exec jekyll serve --config _config.yml,_config.local.yml`.

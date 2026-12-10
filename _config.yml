@@ -62,7 +62,6 @@ exclude:
   - talkmap.ipynb
   - talkmap_out.ipynb
   - files
-  - _posts
   - _drafts
   - _portfolio
   - _publications
@@ -99,6 +98,13 @@ defaults:
     values:
       layout: single
       author_profile: true
+  - scope:
+      path: ''
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      permalink: /blog/:year/:month/:day/:title/
 sass:
   sass_dir: _sass
   style: compressed
