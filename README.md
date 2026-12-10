@@ -1,6 +1,6 @@
 # Dexuan Zhao - Academic Homepage
 
-Visit [Dexuan Zhao's academic homepage (赵得轩)](https://gojosatolu.github.io/) for publications, research projects and a CV.
+Visit [Dexuan Zhao's academic homepage (赵得轩)](https://dexuanzhao.github.io/) for publications, research projects and a CV.
 
 The site uses Academic Pages / Minimal Mistakes. The original MIT license is retained.
 
@@ -21,7 +21,7 @@ Install Ruby 3.3+, then run `bundle install` and `bundle exec jekyll serve --con
 
 ## GitHub Pages
 
-Target repository: `gojosatolu/gojosatolu.github.io`; default website: `https://gojosatolu.github.io`.
+The homepage is published from [dexuanzhao/dexuanzhao.github.io](https://github.com/dexuanzhao/dexuanzhao.github.io) at [dexuanzhao.github.io](https://dexuanzhao.github.io/).
 Publishing uses **Settings > Pages > Source > GitHub Actions**.
 The included workflow builds on pushes to either `master` or `main`.
 

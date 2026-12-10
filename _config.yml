@@ -4,9 +4,9 @@ title: Dexuan Zhao
 title_separator: '|'
 name: Dexuan Zhao
 description: "Dexuan Zhao studies multi-view learning, causal learning, and low-level vision at Zhengzhou University and is exploring spatial intelligence and world models."
-url: https://gojosatolu.github.io
+url: https://dexuanzhao.github.io
 baseurl: ''
-repository: gojosatolu/gojosatolu.github.io
+repository: dexuanzhao/dexuanzhao.github.io
 author:
   avatar: dexuan-zhao.jpg
   name: Dexuan Zhao
@@ -14,7 +14,7 @@ author:
   location: Zhengzhou, China
   employer: Zhengzhou University
   email: xaviersivan@stu.zzu.edu.cn
-  github: gojosatolu
+  github: dexuanzhao
   orcid: https://orcid.org/0009-0003-0978-1771
 breadcrumbs: false
 words_per_minute: 160
@@ -32,7 +32,7 @@ social:
   type: Person
   name: Dexuan Zhao
   links:
-    - https://github.com/gojosatolu
+    - https://github.com/dexuanzhao
     - https://orcid.org/0009-0003-0978-1771
 include:
   - _pages
