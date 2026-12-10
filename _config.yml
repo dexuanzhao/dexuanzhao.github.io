@@ -3,7 +3,7 @@ site_theme: default
 title: Dexuan Zhao
 title_separator: '|'
 name: Dexuan Zhao
-description: "Dexuan Zhao - Software Engineering undergraduate at Zhengzhou University. Research interests in causal learning, spatial vision, model compression, and low-level vision."
+description: "Dexuan Zhao studies multi-view learning, causal learning, and low-level vision at Zhengzhou University and is exploring spatial intelligence and world models."
 url: https://gojosatolu.github.io
 baseurl: ''
 repository: gojosatolu/gojosatolu.github.io
@@ -15,6 +15,7 @@ author:
   employer: Zhengzhou University
   email: xaviersivan@stu.zzu.edu.cn
   github: gojosatolu
+  orcid: https://orcid.org/0009-0003-0978-1771
 breadcrumbs: false
 words_per_minute: 160
 future: false
@@ -32,6 +33,7 @@ social:
   name: Dexuan Zhao
   links:
     - https://github.com/gojosatolu
+    - https://orcid.org/0009-0003-0978-1771
 include:
   - _pages
 exclude:

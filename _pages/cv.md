@@ -8,7 +8,7 @@ redirect_from:
 
 [Download CV (PDF)]({{ '/assets/documents/dexuan-zhao-cv.pdf' | relative_url }}){: .btn .btn--primary}
 
-**Dexuan Zhao** · [xaviersivan@stu.zzu.edu.cn](mailto:xaviersivan@stu.zzu.edu.cn) · [GitHub](https://github.com/gojosatolu)
+**Dexuan Zhao** · [{{ site.author.email }}](mailto:{{ site.author.email }}) · [ORCID]({{ site.author.orcid }}) · [GitHub](https://github.com/{{ site.author.github }})
 
 ## Education
 
@@ -17,7 +17,7 @@ redirect_from:
 
 ## Research Interests
 
-Causal learning, spatial vision, model compression, and low-level vision.
+My research interests include multi-view learning, causal learning, and low-level vision. I am also exploring spatial intelligence and world models.
 
 ## Publications
 

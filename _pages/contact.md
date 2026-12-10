@@ -4,9 +4,11 @@ description: "Contact Dexuan Zhao (赵得轩) at Zhengzhou University by email o
 permalink: /contact/
 ---
 
-**Email:** [xaviersivan@stu.zzu.edu.cn](mailto:xaviersivan@stu.zzu.edu.cn)
+I welcome questions about my work and ideas for research collaborations. Feel free to email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
-**GitHub:** [github.com/gojosatolu](https://github.com/gojosatolu)
+**ORCID:** [0009-0003-0978-1771]({{ site.author.orcid }})
+
+**GitHub:** [github.com/{{ site.author.github }}](https://github.com/{{ site.author.github }})
 
 **Current affiliation:** Zhengzhou University, Zhengzhou, China.
 

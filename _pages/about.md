@@ -1,18 +1,20 @@
 ---
 title: "Dexuan Zhao (赵得轩)"
 seo_title: "Dexuan Zhao (赵得轩) | Computer Vision at Zhengzhou University"
-description: "Dexuan Zhao (赵得轩) studies causal learning and computer vision at Zhengzhou University. Research includes CFI-MEF (AAAI 2027) and multi-view clustering."
+description: "Dexuan Zhao (赵得轩) studies multi-view learning, causal learning, and low-level vision at Zhengzhou University. Current explorations include spatial intelligence and world models."
 permalink: /
 author_profile: true
 redirect_from:
   - /about/
 ---
 
-I am a final-year Software Engineering undergraduate at **Zhengzhou University**. I study how causal learning can help vision models distinguish what is in a scene from how it was captured. My interests also include spatial vision, from 3D vision to spatial intelligence, model compression, and low-level vision.
+I am a final-year Software Engineering undergraduate at **Zhengzhou University**. My research interests are **multi-view learning, causal learning, and low-level vision**. I am currently exploring **spatial intelligence and world models**.
 
 In **September 2027**, I will join the School of Artificial Intelligence at **Xi'an Jiaotong University** for a direct-entry Ph.D. in pattern recognition and computer vision under the supervision of [Prof. Yicong He](https://faculty.xjtu.edu.cn/heyicong/zh_CN/index.htm).
 
-<p class="profile-actions"><a href="mailto:xaviersivan@stu.zzu.edu.cn">Email</a><span> / </span><a href="https://github.com/gojosatolu">GitHub</a><span> / </span><a href="{{ '/cv/' | relative_url }}">Curriculum Vitae</a></p>
+*If you'd like to discuss a paper, share a research idea, or work together, I'd love to [hear from you by email](mailto:{{ site.author.email }}).*
+
+<p class="profile-actions"><a href="{{ site.author.orcid }}">ORCID</a><span> / </span><a href="https://github.com/{{ site.author.github }}">GitHub</a><span> / </span><a href="{{ '/cv/' | relative_url }}">Curriculum Vitae</a></p>
 
 ## News
 

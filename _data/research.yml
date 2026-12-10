@@ -19,7 +19,6 @@
 - name: CoDe-MVC
   kind: manuscript
   title: "CoDe-MVC: Counterfactual Debiased Deep Multi-View Clustering via Causal Disentanglement Representation Learning"
-  status: Preparing for resubmission
+  status: Resubmission planned
   area: Causal learning / Multi-view clustering
   summary: "A framework for multi-view clustering that separates shared content from view-specific style. Counterfactual style interventions and an invariance-based reweighting module are designed to reduce spurious cross-view alignment."
-  code: https://github.com/gojosatolu/CoDeMVC
