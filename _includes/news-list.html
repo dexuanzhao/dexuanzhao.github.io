@@ -1,0 +1,12 @@
+{% assign entries = site.data.news | sort: "date" | reverse %}
+<ul class="news-list">
+  {% for item in entries limit: include.limit %}
+  <li>
+    <time datetime="{{ item.date }}">{{ item.date | date: "%b %-d, %Y" }}</time>
+    <div>{{ item.text | markdownify }}</div>
+  </li>
+  {% endfor %}
+</ul>
+{% if include.limit and entries.size > include.limit %}
+  <p><a href="{{ '/news/' | relative_url }}">All news</a></p>
+{% endif %}

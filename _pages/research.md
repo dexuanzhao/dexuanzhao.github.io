@@ -1,10 +1,13 @@
 ---
 title: "Research & Projects"
+description: "Publications and ongoing research by Dexuan Zhao (赵得轩), including CFI-MEF at AAAI 2027 and CoDe-MVC for multi-view clustering."
 permalink: /research/
 ---
 
-My current projects investigate causal representation learning in multi-view clustering and low-level vision.
+## Publications
 
-## Manuscripts & Ongoing Work
+{% include research-list.html kind="publication" %}
 
-{% include research-list.html %}
+## Ongoing Research
+
+{% include research-list.html kind="manuscript" %}

@@ -1,8 +1,10 @@
 - year: '2026'
+  id: robocup-rescue
   award: First Prize, National Competition
   event: "China Robot Competition and RoboCup China Open - RoboCup Rescue Simulation"
   detail: "Team ZZURescue, Zhengzhou University."
 - year: '2026'
+  id: market-research
   award: First Prize, Henan Provincial Selection
   event: "16th National College Student Market Research and Analysis Competition (Zhengda Cup)"
   detail: Undergraduate category; team award.
@@ -11,6 +13,7 @@
   event: "19th Challenge Cup - AI+ Special Competition"
   detail: "Team project: an EEG + fNIRS hybrid brain-computer interface-driven VR upper-limb rehabilitation system."
 - year: '2025'
+  id: fira-5v5
   award: Second Prize, National Competition
   event: "China Robot Competition and RoboCup China Open - FIRA Simulation 5 vs. 5"
   detail: "Team ZZU5v5, Zhengzhou University."

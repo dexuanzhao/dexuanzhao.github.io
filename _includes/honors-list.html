@@ -1,5 +1,5 @@
 {% for honor in site.data.honors %}
-<div class="honor-entry">
+<div class="honor-entry"{% if honor.id %} id="{{ honor.id }}"{% endif %}>
   <p class="research-meta">{{ honor.year }}</p>
   <h3>{{ honor.award }}</h3>
   <p>{{ honor.event }}<br><span class="muted">{{ honor.detail }}</span></p>

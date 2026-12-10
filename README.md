@@ -1,16 +1,19 @@
 # Dexuan Zhao - Academic Homepage
 
-English academic homepage based on Academic Pages / Minimal Mistakes. The original MIT license is retained.
+Visit [Dexuan Zhao's academic homepage (赵得轩)](https://gojosatolu.github.io/) for publications, research projects and a CV.
+
+The site uses Academic Pages / Minimal Mistakes. The original MIT license is retained.
 
 ## Edit content
 
 - `_pages/about.md`: biography and research interests
-- `_data/research.yml`: the two manuscripts, summaries and accurate submission status
+- `_data/news.yml`: add a date and a one-sentence update. The latest three appear on the homepage and the complete list appears at `/news/`.
+- `_data/research.yml`: publication authors, equal contributions, acceptance information, figure, code, and ongoing manuscripts
 - `_includes/education-content.md`: education and future Ph.D. entry
 - `_data/honors.yml`: verified team awards
 - `_pages/contact.md`: public contact information
 - `images/dexuan-zhao.jpg`: original portrait supplied by the owner
-- `assets/documents/dexuan-zhao-cv.pdf`: downloadable English CV draft
+- `assets/documents/dexuan-zhao-cv.pdf`: downloadable English CV
 
 ## Preview locally
 

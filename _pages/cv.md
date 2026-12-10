@@ -1,5 +1,6 @@
 ---
 title: Curriculum Vitae
+description: "Curriculum vitae of Dexuan Zhao (赵得轩), including education, publications, research projects, and honors."
 permalink: /cv/
 redirect_from:
   - /resume/
@@ -16,11 +17,15 @@ redirect_from:
 
 ## Research Interests
 
-Causal learning; spatial vision; model compression; low-level vision.
+Causal learning, spatial vision, model compression, and low-level vision.
 
-## Research & Projects
+## Publications
 
-{% include research-list.html %}
+{% include research-list.html kind="publication" compact=true %}
+
+## Ongoing Research
+
+{% include research-list.html kind="manuscript" %}
 
 ## Selected Honors & Awards
 

@@ -1,5 +1,6 @@
 ---
 title: "Selected Honors & Awards"
+description: "Selected team awards in robot simulation, AI-assisted rehabilitation and market research earned by Dexuan Zhao at Zhengzhou University."
 permalink: /honors/
 ---
 

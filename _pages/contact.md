@@ -1,5 +1,6 @@
 ---
 title: Contact
+description: "Contact Dexuan Zhao (赵得轩) at Zhengzhou University by email or explore research code on GitHub."
 permalink: /contact/
 ---
 
