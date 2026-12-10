@@ -1,5 +1,5 @@
 {% assign entries = site.data.news | sort: "date" | reverse %}
-<ul class="news-list">
+<ul class="news-list" role="list">
   {% for item in entries limit: include.limit %}
   <li>
     <time datetime="{{ item.date }}">{{ item.date | date: "%b %-d, %Y" }}</time>
