@@ -1,19 +1,23 @@
 {% assign works = site.data.research | where: "kind", include.kind %}
 {% for work in works %}
 {% if work.kind == "publication" %}
-<article class="publication-entry{% if include.compact %} publication-entry--compact{% endif %}" id="{{ work.id }}">
-  {% unless include.compact %}
-    <a class="publication-figure" href="{{ work.figure | relative_url }}" aria-label="View the full-size {{ work.name }} method diagram">
-      <img src="{{ work.figure | relative_url }}" width="1920" height="1080" alt="{{ work.figure_alt | escape }}">
-    </a>
-  {% endunless %}
+<article class="publication-entry" id="{{ work.id }}">
+  <a class="publication-figure" href="{{ work.figure | relative_url }}" aria-label="View the full-size {{ work.name }} method diagram">
+    <img src="{{ work.figure | relative_url }}" width="1920" height="1080" alt="{{ work.figure_alt | escape }}">
+  </a>
   <div class="publication-details">
-    <h3>{{ work.title | escape }}</h3>
-    <p class="publication-authors">{% for author in work.authors %}{% if author.name == site.author.name %}<strong>{{ author.name }}</strong>{% else %}{{ author.name }}{% endif %}{% if author.equal %}<sup>†</sup>{% elsif author.corresponding %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-    <p class="publication-credits">† Equal contribution <span aria-hidden="true">·</span> * Corresponding author</p>
-    <p class="publication-venue"><a href="{{ work.venue_url }}">{{ work.venue }}</a> <span aria-hidden="true">·</span> Accepted <time datetime="{{ work.accepted_on }}">{{ work.accepted_on | date: "%B %-d, %Y" }}</time></p>
-    {% unless include.compact %}<p class="publication-summary">{{ work.summary }}</p>{% endunless %}
-    <p class="publication-links"><a href="{{ work.code }}">Code</a>{% unless include.compact %} <span aria-hidden="true">·</span> <a href="{{ work.figure | relative_url }}">Full-size figure</a>{% endunless %}</p>
+    {% if include.preview %}
+      <h3><a href="{{ '/research/' | relative_url }}#{{ work.id }}">{{ work.title | escape }}</a></h3>
+    {% else %}
+      <h3>{{ work.title | escape }}</h3>
+    {% endif %}
+    <p class="publication-authors">{% for author in work.authors %}{% if author.name == site.author.name %}<strong>{{ author.name }}</strong>{% else %}{{ author.name }}{% endif %}{% unless include.preview %}{% if author.equal %}<sup>†</sup>{% elsif author.corresponding %}<sup>*</sup>{% endif %}{% endunless %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+    {% unless include.preview %}<p class="publication-credits">† Equal contribution <span aria-hidden="true">·</span> * Corresponding author</p>{% endunless %}
+    <p class="publication-venue"><a href="{{ work.venue_url }}">{{ work.venue }}</a></p>
+    {% unless include.preview %}
+      <p class="publication-summary">{{ work.summary }}</p>
+      <p class="publication-links"><a href="{{ work.code }}">Code</a> <span aria-hidden="true">·</span> <a href="{{ work.figure | relative_url }}">Full-size figure</a></p>
+    {% endunless %}
   </div>
 </article>
 {% else %}

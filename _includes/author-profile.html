@@ -20,6 +20,7 @@
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
+  {% unless page.url == "/contact/" %}
   <div class="author__urls-wrapper">
     <button class="btn btn--inverse">Links</button>
     <ul class="author__urls social-icons">
@@ -27,16 +28,16 @@
       {% if author.location %}
         <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ author.location }}</li>
       {% endif %}
-      {% if author.employer %}
+      {% if author.employer and page.url != "/" %}
         <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</li>
       {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
-      {% if author.email %}
+      {% if author.email and page.url != "/" %}
         <li><a class="author-email" href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i><span>{{ author.email }}</span></a></li>
       {% endif %}
-      {% if author.wechat_qr %}
+      {% if author.wechat_qr and page.url != "/" %}
         <li><a href="{{ author.wechat_qr | relative_url }}" aria-label="Open WeChat QR code"><i class="fab fa-fw fa-weixin icon-pad-right" aria-hidden="true"></i>WeChat</a></li>
       {% endif %}
 
@@ -170,4 +171,5 @@
       {% endif %}      
     </ul>
   </div>
+  {% endunless %}
 </div>

@@ -4,4 +4,4 @@ description: "Dexuan Zhao's education at Xinzheng Second High School, Zhengzhou 
 permalink: /education/
 ---
 
-{% include education-list.html heading=2 %}
+{% include education-list.html %}

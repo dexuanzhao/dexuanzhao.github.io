@@ -10,11 +10,11 @@ redirect_from:
 
 I am a final-year Software Engineering undergraduate at **Zhengzhou University**. My research interests are **multi-view learning, causal learning, and low-level vision**. I am currently exploring **spatial intelligence and world models**.
 
-In **September 2027**, I will join the School of Artificial Intelligence at **Xi'an Jiaotong University** for a direct-entry Ph.D. in pattern recognition and computer vision under the supervision of [Prof. Yicong He](https://faculty.xjtu.edu.cn/heyicong/zh_CN/index.htm).
+I will join [Xi'an Jiaotong University]({{ '/education/' | relative_url }}) as a direct-entry Ph.D. student in September 2027.
 
 *If you'd like to discuss a paper, share a research idea, or work together, email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).* {% include copy-email.html %}
 
-<p class="profile-actions"><a href="{{ site.author.orcid }}">ORCID</a><span> / </span><a href="https://github.com/{{ site.author.github }}">GitHub</a><span> / </span><a href="{{ site.author.wechat_qr | relative_url }}" aria-label="Open WeChat QR code"><i class="fab fa-weixin" aria-hidden="true"></i> WeChat</a><span> / </span><a href="{{ '/cv/' | relative_url }}">Curriculum Vitae</a></p>
+<p class="profile-actions"><a href="{{ site.author.wechat_qr | relative_url }}" aria-label="Open WeChat QR code"><i class="fab fa-weixin" aria-hidden="true"></i> WeChat</a><span aria-hidden="true"> / </span><a href="{{ '/cv/' | relative_url }}">Curriculum Vitae</a></p>
 
 ## News
 
@@ -22,10 +22,6 @@ In **September 2027**, I will join the School of Artificial Intelligence at **Xi
 
 ## Publications
 
-{% include research-list.html kind="publication" %}
+{% include research-list.html kind="publication" preview=true %}
 
-## Ongoing Research
-
-{% include research-list.html kind="manuscript" %}
-
-<p><a href="{{ '/education/' | relative_url }}">Education</a> &nbsp;&middot;&nbsp; <a href="{{ '/honors/' | relative_url }}">Selected honors</a> &nbsp;&middot;&nbsp; <a href="{{ '/contact/' | relative_url }}">Contact</a></p>
+[All research and ongoing projects]({{ '/research/' | relative_url }})
