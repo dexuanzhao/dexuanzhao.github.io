@@ -12,8 +12,7 @@ redirect_from:
 
 ## Education
 
-{% capture education %}{% include education-content.md %}{% endcapture %}
-{{ education | markdownify }}
+{% include education-list.html heading=3 %}
 
 ## Research Interests
 

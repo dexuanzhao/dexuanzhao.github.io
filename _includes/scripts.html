@@ -1,3 +1,6 @@
 <script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>
+{% if page.url == "/" or page.url == "/contact/" %}
+  <script type="module" src="{{ '/assets/js/copy-email.js' | relative_url }}"></script>
+{% endif %}
 
 {% include analytics.html %}

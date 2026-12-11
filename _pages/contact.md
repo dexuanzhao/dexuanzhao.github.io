@@ -4,7 +4,9 @@ description: "Contact Dexuan Zhao (赵得轩) at Zhengzhou University by email o
 permalink: /contact/
 ---
 
-I welcome questions about my work and ideas for research collaborations. Feel free to email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
+I welcome questions about my work and ideas for research collaborations. Feel free to email me at [{{ site.author.email }}](mailto:{{ site.author.email }}). {% include copy-email.html %}
+
+<a href="{{ site.author.wechat_qr | relative_url }}"><i class="fab fa-weixin" aria-hidden="true"></i> WeChat QR code</a>
 
 **ORCID:** [0009-0003-0978-1771]({{ site.author.orcid }})
 

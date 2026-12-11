@@ -1,8 +1,7 @@
 ---
 title: Education
-description: "Dexuan Zhao's Software Engineering degree at Zhengzhou University and upcoming doctoral studies at Xi'an Jiaotong University."
+description: "Dexuan Zhao's education at Xinzheng Second High School, Zhengzhou University, and Xi'an Jiaotong University's Institute of Artificial Intelligence and Robotics."
 permalink: /education/
 ---
 
-{% capture education %}{% include education-content.md %}{% endcapture %}
-{{ education | markdownify }}
+{% include education-list.html heading=2 %}

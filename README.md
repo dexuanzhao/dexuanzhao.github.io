@@ -9,7 +9,7 @@ The site uses Academic Pages / Minimal Mistakes. The original MIT license is ret
 - `_pages/about.md`: biography and research interests
 - `_data/news.yml`: add a date and a one-sentence update. The latest three appear on the homepage and the complete list appears at `/news/`.
 - `_data/research.yml`: publication authors, equal contributions, acceptance information, figure, code, and ongoing manuscripts
-- `_includes/education-content.md`: education and future Ph.D. entry
+- `_includes/education-list.html`: schools, dates, and institutional marks on the Education and CV pages
 - `_data/honors.yml`: verified team awards
 - `_pages/contact.md`: public contact information
 - `images/dexuan-zhao.jpg`: original portrait supplied by the owner
